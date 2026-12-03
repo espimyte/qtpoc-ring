@@ -334,5 +334,15 @@
 		"url": "https://bechnokid.com",
 		"desc": "The personal site of a Viet-American queer person. Contains artwork, a blog, some resources, and more???",
 		"button": "/button/bechnokid.png"
+	},
+	{
+		"name": "v's house",
+		"url": "https://vincentwhittman.neocities.org/",
+		"desc": "personal/mostly blog site of an aroace + blk creature ^__^"
+	},
+	{
+		"name": "enter the spiral",
+		"url": "https://enterthespiral.neocities.org/",
+		"desc": "website hosting my artwork and writings from a Black and Puerto Rican perspective"
 	}
 ]
