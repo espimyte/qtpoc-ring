@@ -344,5 +344,11 @@
 		"name": "enter the spiral",
 		"url": "https://enterthespiral.neocities.org/",
 		"desc": "website hosting my artwork and writings from a Black and Puerto Rican perspective"
+	},
+	{
+		"name": "The Lunarium",
+		"url": "https://lunarae.neocities.org/",
+		"desc": "a little personal site from a black & filipino queer femme, just a sweet & silly little collection of things i love.",
+		"button": "/button/lunarium.gif"
 	}
 ]
