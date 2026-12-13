@@ -350,5 +350,16 @@
 		"url": "https://lunarae.neocities.org/",
 		"desc": "a little personal site from a black & filipino queer femme, just a sweet & silly little collection of things i love.",
 		"button": "/button/lunarium.gif"
+	},
+	{
+		"name": "d3ssie's place",
+		"url": "https://d3ssie.nekoweb.org/",
+		"desc": "A place for me (a mixed Indigenous-Canadian lesbian) to learn HTML and share my projects!",
+		"button": "/button/d3ssie.gif"
+	},
+	{
+		"name": "robotgenes",
+		"url": "https://robotgenes.neocities.org/",
+		"desc": "this is a blog about a genderfluid person thinking they r a robot a bit."
 	}
 ]
